@@ -1,0 +1,4 @@
+# Thư viện bổ sung khi chạy phát triển ở máy cá nhân (local)
+-r requirements.txt
+uvicorn>=0.32.0
+scipy>=1.13.0
